@@ -4,17 +4,17 @@ This project demonstrates **uplift / incremental impact modeling** for an email 
 
 ## Why this is different
 
-- **Causal framing**: optimize *incrementality*, not correlation.
+- **Causal framing**: optimize _incrementality_, not correlation.
 - **Multi-treatment policy**: choose among **No email / Men's / Women's** per customer.
 - **Business-ready**: include **email cost** and estimate **incremental value** of a targeting policy.
 
 ## Dataset
 
-Source: Kevin Hillstrom — *MineThatData E-Mail Analytics and Data Mining Challenge* (CSV). Download link is referenced in the original blog post.
+Source: Kevin Hillstrom — _MineThatData E-Mail Analytics and Data Mining Challenge_ (CSV). Download link is referenced in the original blog post.
 
 ## Quickstart
 
-1) Create environment and install deps:
+1. Create environment and install deps:
 
 ```bash
 python -m venv .venv
@@ -22,13 +22,13 @@ source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 ```
 
-2) Train models (downloads dataset, trains, saves artifacts):
+2. Train models (downloads dataset, trains, saves artifacts):
 
 ```bash
 python train.py
 ```
 
-3) Run the Streamlit demo:
+3. Run the Streamlit demo:
 
 ```bash
 streamlit run app.py
@@ -44,4 +44,3 @@ streamlit run app.py
 - `app.py`: Streamlit app (policy simulator + uplift curves + scoring)
 - `train.py`: training pipeline (download → preprocess → train → evaluate → save artifacts)
 - `src/`: reusable modules (data, features, policy evaluation)
-
